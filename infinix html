@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity Pro Design & Build | Luxury Architecture Nyeri</title>
+    <!-- Tailwind CSS Engine for High-Fidelity UI Layouts -->
+    <script src="https://tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        goldPrimary: '#d4af37',
+                        goldHover: '#aa8c2c',
+                        charcoalDark: '#0c0c0e',
+                        charcoalCard: '#141417'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-charcoalDark text-slate-200 font-sans antialiased selection:bg-goldPrimary selection:text-black">
+
+    <!-- 1. LIVE SYSTEM ANNOUNCEMENT TAPE -->
+    <div class="bg-gradient-to-r from-neutral-950 via-zinc-900 to-neutral-950 text-goldPrimary text-[11px] font-black py-2.5 px-4 text-center tracking-widest uppercase border-b border-goldPrimary/20">
+        <i class="fas fa-compass-drafting mr-2"></i> Crafting Premium Architectural Landmarks Across Nyeri & Central Kenya
+    </div>
+
+    <!-- 2. STICKY MODERN BRAND NAVIGATION -->
+    <nav class="sticky top-0 z-50 bg-charcoalDark/90 backdrop-blur-md border-b border-neutral-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="border-2 border-goldPrimary p-2 rounded-lg">
+                    <i class="fas fa-archway text-2xl text-goldPrimary"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-black tracking-widest text-white block">INFINITY PRO</span>
+                    <span class="text-[9px] font-bold text-goldPrimary tracking-widest uppercase block -mt-1">Design & Build Ltd</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest text-slate-400">
+                <a href="#about" class="hover:text-goldPrimary transition-colors">Our Firm</a>
+                <a href="#portfolio" class="hover:text-goldPrimary transition-colors">Showroom</a>
+                <a href="#consultation" class="hover:text-goldPrimary transition-colors">Build Brief</a>
+            </div>
+
+            <!-- Header Action Call-out -->
+            <a href="#consultation" class="bg-goldPrimary hover:bg-goldHover text-black font-black text-xs uppercase tracking-wider px-5 py-3 rounded transition-all shadow-lg shadow-goldPrimary/10">
+                <i class="fas fa-phone-flip mr-2"></i> Book Consultation
+            </a>
+        </div>
+    </nav>
+
+    <!-- 3. IMMERSIVE HERO SECTION -->
+    <header class="relative py-24 lg:py-36 px-4 text-center bg-[radial-gradient(circle_at_50%_50%,rgba(212,175,55,0.08),transparent_60%)]">
+        <div class="max-w-4xl mx-auto relative z-10">
+            <span class="text-goldPrimary font-bold text-xs tracking-widest uppercase px-4 py-1.5 rounded-full border border-goldPrimary/30 bg-goldPrimary/5">
+                Architectural Masterpieces • Built to Last
+            </span>
+            <h1 class="text-4xl sm:text-7xl font-black tracking-tight mt-6 mb-6 text-white uppercase leading-tight">
+                Design Integrity.<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-goldPrimary to-amber-500">Premium Execution.</span>
+            </h1>
+            <p class="text-slate-400 text-sm sm:text-lg mb-12 max-w-2xl mx-auto font-light leading-relaxed">
+                Transforming residential estates and commercial properties across Nyeri into premium landmarks. We handle everything from custom interior design layouts to full site construction structural drafting.
+            </p>
+            <div class="flex flex-wrap justify-center items-center gap-6 text-xs uppercase tracking-wider font-bold text-slate-300">
+                <span><i class="fas fa-check text-goldPrimary mr-2"></i> Concept Design</span>
+                <span class="text-neutral-700">|</span>
+                <span><i class="fas fa-check text-goldPrimary mr-2"></i> Structural Engineering</span>
+                <span class="text-neutral-700">|</span>
+                <span><i class="fas fa-check text-goldPrimary mr-2"></i> Main Contracting</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 4. TRUST BRAND BAR -->
+    <section id="about" class="border-t border-b border-neutral-800 bg-neutral-950 py-12 px-4">
+        <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div>
+                <span class="block text-3xl font-black text-white">100%</span>
+                <span class="text-[10px] uppercase font-bold tracking-widest text-slate-500 mt-1 block">NCA Vetted</span>
+            </div>
+            <div>
+                <span class="block text-3xl font-black text-white">15+</span>
+                <span class="text-[10px] uppercase font-bold tracking-widest text-slate-500 mt-1 block">Completed Projects</span>
+            </div>
+            <div>
+                <span class="block text-3xl font-black text-white">Nyeri</span>
+                <span class="text-[10px] uppercase font-bold tracking-widest text-slate-500 mt-1 block">Local Office Hub</span>
+            </div>
+            <div>
+                <span class="block text-3xl font-black text-white">Top-Tier</span>
+                <span class="text-[10px] uppercase font-bold tracking-widest text-slate-500 mt-1 block">Premium Materials</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ARCHITECTURAL SHOWROOM WITH FUNCTIONAL FILTER TABS -->
+    <main id="portfolio" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div class="text-center max-w-xl mx-auto mb-10">
+            <h2 class="text-3xl font-black tracking-tight text-white uppercase">Project Portfolio Showroom</h2>
+            <p class="text-slate-500 text-xs mt-2">Filter and view our engineering layouts designed for high-end Kenyan properties.</p>
+        </div>
+
+        <!-- Dynamic Filter Controls Tab -->
+        <div class="flex justify-center space-x-4 mb-12 text-xs font-bold uppercase tracking-widest">
+            <button onclick="filterPortfolio('all')" id="tab-all" class="bg-goldPrimary text-black px-5 py-2.5 rounded transition-all">Show All</button>
+            <button onclick="filterPortfolio('residential')" id="tab-residential" class="bg-neutral-900 text-slate-400 hover:text-white px-5 py-2.5 rounded transition-all border border-neutral-800">Residential</button>
+            <button onclick="filterPortfolio('commercial')" id="tab-commercial" class="bg-neutral-900 text-slate-400 hover:text-white px-5 py-2.5 rounded transition-all border border-neutral-800">Commercial</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- PROJECT 1: RESIDENTIAL -->
+            <div class="portfolio-item residential bg-charcoalCard rounded-xl border border-neutral-800 overflow-hidden shadow-2xl flex flex-col group hover:border-goldPrimary/30 transition-all duration-300">
+                <div class="bg-neutral-950 p-12 flex items-center justify-center h-64 border-b border-neutral-800 relative">
+                    <i class="fas fa-house-chimney-luxury text-6xl text-goldPrimary/40 group-hover:scale-105 transition-transform duration-300"></i>
+                </div>
+                <div class="p-6">
+                    <span class="text-[10px] font-bold text-goldPrimary uppercase tracking-widest">Luxury Residential</span>
+                    <h3 class="text-xl font-bold text-white mt-1">Kamakwa Ridge Residence</h3>
+                    <p class="text-slate-400 text-xs mt-3 leading-relaxed">Contemporary 5-bedroom luxury villa layout featuring double-volume custom stonework and ambient natural light framing.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 2: COMMERCIAL -->
+            <div class="portfolio-item commercial bg-charcoalCard rounded-xl border border-neutral-800 overflow-hidden shadow-2xl flex flex-col group hover:border-goldPrimary/30 transition-all duration-300">
+                <div class="bg-neutral-950 p-12 flex items-center justify-center h-64 border-b border-neutral-800 relative">
+                    <i class="fas fa-building-office text-6xl text-goldPrimary/40 group-hover:scale-105 transition-transform duration-300"></i>
+                </div>
+                <div class="p-6">
+                    <span class="text-[10px] font-bold text-goldPrimary uppercase tracking-widest">Commercial Hub</span>
+                    <h3 class="text-xl font-bold text-white mt-1">The Nyeri Executive Plaza</h3>
+                    <p class="text-slate-400 text-xs mt-3 leading-relaxed">Commercial retail strip layout boasting reinforced structural concrete frames, curtain walls, and solar panel arrays.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 3: RESIDENTIAL -->
+            <div class="portfolio-item residential bg-charcoalCard rounded-xl border border-neutral-800 overflow-hidden shadow-2xl flex flex-col group hover:border-goldPrimary/30 transition-all duration-300">
+                <div class="bg-neutral-950 p-12 flex items-center justify-center h-64 border-b border-neutral-800 relative">
+                    <i class="fas fa-compass-drafting text-6xl text-goldPrimary/40 group-hover:scale-105 transition-transform duration-300"></i>
+                </div>
+                <div class="p-6">
+                    <span class="text-[10px] font-bold text-goldPrimary uppercase tracking-widest">Modern Residential</span>
