@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nyeri Digital Hub | Premium Infinix Smartphone Catalog</title>
+    <!-- Tailwind CSS for modern, fast styling -->
+    <script src="https://tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body class="bg-gray-50 font-sans antialiased text-gray-900">
+
+    <!-- 1. HEADER SECTION -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-black tracking-tight text-emerald-600">NYERI</span>
+                <span class="text-2xl font-light text-gray-500">DIGITAL HUB</span>
+            </div>
+            <a href="https://wa.me" 
+               target="_blank" 
+               class="bg-emerald-600 hover:bg-emerald-700 text-white font-medium px-4 py-2 rounded-full text-sm transition-all shadow-sm flex items-center space-x-2">
+                <i class="fab fa-whatsapp text-lg"></i>
+                <span class="hidden sm:inline">Chat With Us</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. HERO / INTRODUCTION SECTION -->
+    <section class="relative bg-gradient-to-br from-gray-900 via-emerald-950 to-gray-900 py-16 px-4 text-center text-white">
+        <div class="max-w-3xl mx-auto">
+            <span class="bg-emerald-500/20 text-emerald-400 font-semibold text-xs tracking-wider uppercase px-3 py-1 rounded-full border border-emerald-500/30">
+                Authorized Nyeri Retail Catalog
+            </span>
+            <h1 class="text-3xl md:text-5xl font-black tracking-tight mt-4 mb-6 leading-tight">
+                Get the Latest Infinix Phones in Nyeri Town
+            </h1>
+            <p class="text-gray-300 text-base md:text-lg mb-8 max-w-xl mx-auto">
+                Browse our current genuine stock below. Enjoy instant delivery within Nyeri Town, Kamakwa, and Ruring'u with full store warranty.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 text-sm text-gray-300">
+                <span class="flex items-center"><i class="fas fa-check-circle text-emerald-400 mr-2"></i> 100% Genuine Devices</span>
+                <span class="flex items-center"><i class="fas fa-truck text-emerald-400 mr-2"></i> Free Town Delivery</span>
+                <span class="flex items-center"><i class="fas fa-shield-alt text-emerald-400 mr-2"></i> 1-Year Carlcare Warranty</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PRODUCT CATALOG GRID -->
+    <main class="max-w-6xl mx-auto px-4 py-16">
+        <h2 class="text-2xl font-bold text-gray-900 mb-2 text-center">Available Stock & Pricing</h2>
+        <p class="text-gray-500 text-sm text-center mb-12">Click any phone to complete your order instantly via WhatsApp</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- PRODUCT 1: INFINIX NOTE SERIES -->
+            <div class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col">
+                <div class="bg-gray-100 p-8 flex items-center justify-center min-h-[240px]">
+                    <!-- Standard placeholder icon setup for demo display -->
+                    <i class="fas fa-mobile-alt text-7xl text-emerald-600 opacity-80"></i>
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 mb-1">Premium Performance</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Infinix Note 50 Pro</h3>
+                    <p class="text-sm text-gray-500 mb-4 flex-1">The ultimate multitasking powerhouse. Perfect for heavy gaming, professional mobile photography, and ultra-fast charging.</p>
+                    
+                    <!-- Specifications List -->
+                    <div class="border-t border-b border-gray-100 py-3 my-4 space-y-2 text-xs text-gray-600">
+                        <div class="flex justify-between"><strong>Storage & RAM:</strong> <span>256GB / 12GB RAM</span></div>
+                        <div class="flex justify-between"><strong>Camera System:</strong> <span>108MP Ultra-Clear Triple Cam</span></div>
+                        <div class="flex justify-between"><strong>Battery Capacity:</strong> <span>5000mAh + 68W Fast Charge</span></div>
+                    </div>
+
+                    <div class="flex items-center justify-between mt-auto pt-2">
+                        <div>
+                            <span class="block text-xs text-gray-400 uppercase font-medium">Cash Price</span>
+                            <span class="text-xl font-black text-gray-900">KSh 32,500</span>
+                        </div>
+                        <a href="https://wa.me" 
+                           target="_blank"
+                           class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm transition-colors flex items-center space-x-2">
+                            <i class="fab fa-whatsapp text-base"></i>
+                            <span>Order</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 2: INFINIX HOT SERIES -->
+            <div class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col">
+                <div class="bg-gray-100 p-8 flex items-center justify-center min-h-[240px]">
+                    <i class="fas fa-mobile-alt text-7xl text-orange-500 opacity-80"></i>
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <span class="text-xs font-bold uppercase tracking-wider text-orange-600 mb-1">Value King</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Infinix Hot 60i</h3>
+                    <p class="text-sm text-gray-500 mb-4 flex-1">Unmatched features at a pocket-friendly price. Excellent choice for social media, smooth streaming, and all-day battery life.</p>
+                    
+                    <!-- Specifications -->
+                    <div class="border-t border-b border-gray-100 py-3 my-4 space-y-2 text-xs text-gray-600">
+                        <div class="flex justify-between"><strong>Storage & RAM:</strong> <span>128GB / 8GB RAM</span></div>
+                        <div class="flex justify-between"><strong>Camera System:</strong> <span>50MP AI Dual Camera</span></div>
+                        <div class="flex justify-between"><strong>Battery Capacity:</strong> <span>5000mAh Mega Battery</span></div>
+                    </div>
+
+                    <div class="flex items-center justify-between mt-auto pt-2">
+                        <div>
+                            <span class="block text-xs text-gray-400 uppercase font-medium">Cash Price</span>
+                            <span class="text-xl font-black text-gray-900">KSh 18,900</span>
+                        </div>
+                        <a href="https://wa.me" 
+                           target="_blank"
+                           class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm transition-colors flex items-center space-x-2">
+                            <i class="fab fa-whatsapp text-base"></i>
+                            <span>Order</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 3: INFINIX SMART SERIES -->
+            <div class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col">
+                <div class="bg-gray-100 p-8 flex items-center justify-center min-h-[240px]">
+                    <i class="fas fa-mobile-alt text-7xl text-blue-600 opacity-80"></i>
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <span class="text-xs font-bold uppercase tracking-wider text-blue-600 mb-1">Highly Affordable</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Infinix Smart 9</h3>
+                    <p class="text-sm text-gray-500 mb-4 flex-1">The perfect starter smartphone. Highly reliable hardware optimized for WhatsApp, banking apps, and everyday tasks.</p>
+                    
+                    <!-- Specifications -->
+                    <div class="border-t border-b border-gray-100 py-3 my-4 space-y-2 text-xs text-gray-600">
+                        <div class="flex justify-between"><strong>Storage & RAM:</strong> <span>64GB / 4GB RAM</span></div>
+                        <div class="flex justify-between"><strong>Camera System:</strong> <span>13MP Clear Camera</span></div>
+                        <div class="flex justify-between"><strong>Battery Capacity:</strong> <span>5000mAh Battery Life</span></div>
+                    </div>
+
+                    <div class="flex items-center justify-between mt-auto pt-2">
+                        <div>
+                            <span class="block text-xs text-gray-400 uppercase font-medium">Cash Price</span>
+                            <span class="text-xl font-black text-gray-900">KSh 12,400</span>
+                        </div>
