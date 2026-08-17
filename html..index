@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinix Authorized Smart Hub | Premier Local Catalog</title>
+    <!-- Tailwind CSS Platform Engine -->
+    <script src="https://tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        infGreen: '#10b981',
+                        infDark: '#090d16',
+                        infCard: '#111827'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .thumb-nav { bottom: 16px; left: 50%; transform: translateX(-50%); }
+        .glow-green { filter: drop-shadow(0 0 15px rgba(16, 185, 129, 0.4)); }
+    </style>
+</head>
+<body class="bg-infDark text-slate-100 font-sans antialiased selection:bg-infGreen selection:text-white">
+
+    <!-- 1. LIVE SYSTEM ANNOUNCEMENT TAPE -->
+    <div class="bg-gradient-to-r from-emerald-600 via-teal-700 to-emerald-600 text-white text-[11px] font-black py-2 px-4 text-center tracking-widest uppercase shadow-md relative z-50">
+        <i class="fas fa-shield-halved mr-2 animate-pulse text-yellow-400"></i> Verified Genuine Stock Depot • Full 1-Year Carlcare Warranty Included
+    </div>
+
+    <!-- 2. STICKY MODERN BRAND NAVIGATION -->
+    <nav class="sticky top-0 z-40 bg-infDark/90 backdrop-blur-md border-b border-slate-800/80 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-gradient-to-tr from-emerald-500 to-teal-600 text-white p-2.5 rounded-xl shadow-lg shadow-emerald-500/20">
+                    <i class="fas fa-bolt-lightning text-xl"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-black tracking-tighter text-white block">INFINIX</span>
+                    <span class="text-[9px] font-bold text-emerald-400 tracking-widest uppercase block -mt-1">Authorized Showroom</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-wider text-slate-400">
+                <a href="#catalog" class="hover:text-infGreen transition-colors">Smartphones</a>
+                <a href="#verification" class="hover:text-infGreen transition-colors">Authenticity Guide</a>
+                <a href="#showroom" class="hover:text-infGreen transition-colors">Location Details</a>
+            </div>
+
+            <!-- PRIMARY CONVERSION CALL OUT: Edit phone number parameter here -->
+            <a href="https://wa.me." 
+               target="_blank" 
+               class="bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs uppercase tracking-wider px-5 py-3 rounded-xl shadow-md shadow-emerald-600/10 transition-all flex items-center space-x-2">
+                <i class="fab fa-whatsapp text-sm text-white"></i>
+                <span>Direct Order Line</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- 3. PREMIUM IMMERSIVE HERO -->
+    <header class="relative py-20 lg:py-32 px-4 overflow-hidden border-b border-slate-900 bg-[radial-gradient(circle_at_50%_-20%,rgba(16,185,129,0.15),transparent_70%)]">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="bg-emerald-500/10 text-emerald-400 font-bold text-xs tracking-widest uppercase px-4 py-1.5 rounded-full border border-emerald-500/20">
+                Next-Gen Mobile Architecture
+            </span>
+            <h1 class="text-4xl sm:text-7xl font-black tracking-tight mt-6 mb-6 bg-gradient-to-b from-white via-slate-200 to-slate-500 bg-clip-text text-transparent leading-tight uppercase">
+                Defy Ordinary.<br>Choose Infinix Power.
+            </h1>
+            <p class="text-slate-400 text-sm sm:text-lg mb-10 max-w-2xl mx-auto font-normal leading-relaxed">
+                Step away from outdated retail layouts. Experience verified hardware arrays, crystal-clear pricing modules, and live anti-clone verification checks built directly into Nyeri's cleanest catalog hub.
+            </p>
+            <div class="flex flex-wrap justify-center items-center gap-4 text-xs font-semibold text-slate-300">
+                <span class="bg-slate-900/80 px-4 py-2.5 rounded-xl border border-slate-800"><i class="fas fa-microchip text-emerald-400 mr-2"></i> Dimensity Gaming Cores</span>
+                <span class="bg-slate-900/80 px-4 py-2.5 rounded-xl border border-slate-800"><i class="fas fa-camera text-emerald-400 mr-2"></i> 200MP Master Lenses</span>
+                <span class="bg-slate-900/80 px-4 py-2.5 rounded-xl border border-slate-800"><i class="fas fa-bolt text-emerald-400 mr-2"></i> 100W HyperCharge Ports</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 4. CORE E-COMMERCE HUB -->
+    <main id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+            <div>
+                <h2 class="text-3xl font-black tracking-tight text-white uppercase">Live Retail Fleet</h2>
+                <p class="text-slate-500 text-xs mt-1">Real-time parameters derived from Transsion component configurations.</p>
+            </div>
+            <!-- Category Quick Filters -->
+            <div class="flex flex-wrap gap-2 text-xs font-bold uppercase tracking-wider">
+                <span class="bg-emerald-600 text-white px-4 py-2 rounded-lg cursor-pointer">All Tech Tiers</span>
+                <span class="bg-slate-900 hover:bg-slate-800 text-slate-400 px-4 py-2 rounded-lg border border-slate-800 transition-colors cursor-pointer">GT Gaming</span>
+                <span class="bg-slate-900 hover:bg-slate-800 text-slate-400 px-4 py-2 rounded-lg border border-slate-800 transition-colors cursor-pointer">NOTE Series</span>
+                <span class="bg-slate-900 hover:bg-slate-800 text-slate-400 px-4 py-2 rounded-lg border border-slate-800 transition-colors cursor-pointer">HOT Series</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- MODEL 1: GT GAMING PRO CORES -->
+            <div class="bg-infCard rounded-3xl border border-slate-800/60 shadow-xl overflow-hidden flex flex-col group hover:border-emerald-500/30 transition-all duration-300">
+                <div class="bg-slate-950 m-3 rounded-2xl p-8 flex flex-col items-center justify-center relative overflow-hidden h-64 border border-slate-900">
+                    <span class="absolute top-3 left-3 bg-orange-500/10 text-orange-400 text-[9px] font-black tracking-widest uppercase px-2.5 py-1 rounded-md border border-orange-500/20">
+                        CYBER MECHA DESIGN
+                    </span>
+                    <i class="fas fa-gamepad text-6xl text-emerald-400/80 glow-green transform group-hover:scale-110 transition-transform duration-300"></i>
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <h3 class="text-xl font-black text-white">Infinix GT 30 Pro 5G</h3>
+                    <p class="text-[11px] font-bold text-emerald-400 uppercase tracking-widest mt-1">Esports Flagship Matrix</p>
+                    
+                    <!-- Parametric Technical Specifications Table -->
+                    <div class="bg-slate-950/60 rounded-xl p-4 my-5 space-y-2 text-xs text-slate-300 border border-slate-900">
+                        <div class="flex justify-between"><span class="text-slate-500">Processing Core:</span> <span class="font-bold text-white">MediaTek Dimensity 8200 Ultimate</span></div>
+                        <div class="flex justify-between"><span class="text-slate-500">Memory Matrix:</span> <span class="font-bold text-white">256GB NVMe / 12GB LPDDR5 RAM</span></div>
+                        <div class="flex justify-between"><span class="text-slate-500">Display Engine:</span> <span class="font-bold text-white">6.78" 144Hz Mecha AMOLED</span></div>
+                        <div class="flex justify-between"><span class="text-slate-500">Thermal Control:</span> <span class="font-bold text-orange-400">VC Liquid Cooling Matrix</span></div>
+                    </div>
+
+                    <div class="flex items-center justify-between mt-auto pt-4 border-t border-slate-800/60">
+                        <div>
+                            <span class="block text-[9px] text-slate-500 uppercase font-black">Authorized Price</span>
+                            <span class="text-xl font-black text-white tracking-tight">KSh 39,900</span>
+                        </div>
+                        <a href="https://wa.me." 
+                           target="_blank"
+                           class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-xl shadow-md transition-colors flex items-center space-x-2">
+                            <i class="fab fa-whatsapp text-sm"></i>
+                            <span>Secure Unit</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODEL 2: NOTE ULTRA ARCHITECTURE -->
+            <div class="bg-infCard rounded-3xl border border-slate-800/60 shadow-xl overflow-hidden flex flex-col group hover:border-emerald-500/30 transition-all duration-300">
